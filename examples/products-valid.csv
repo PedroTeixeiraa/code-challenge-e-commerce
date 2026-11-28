@@ -1,0 +1,4 @@
+name,sku,description,category,price,stock,weight_kg
+Everyday Notebook,DEMO-NOTEBOOK,Plain paper notebook,Stationery,12.50,10,0.2500
+Ceramic Mug,DEMO-MUG,"Everyday mug, 350 ml",Kitchen,18.00,8,0.3500
+USB-C Cable,DEMO-CABLE,Braided charging cable,Electronics,9.99,20,

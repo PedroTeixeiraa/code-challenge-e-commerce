@@ -1,0 +1,14 @@
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+.env
+docs/superpowers/
+.superpowers/
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+CLAUDE.md
+GEMINI.md
+.agents/
+.codex/
+.claude/
+.cursor/
